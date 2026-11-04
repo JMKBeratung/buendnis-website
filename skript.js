@@ -23,7 +23,7 @@
   var belegt={};D.events.forEach(function(e){belegt[e.datum+'|'+e.titel]=1});
   treffen(D.treffen.anzahl).forEach(function(d){if(belegt[iso(d)+'|'+D.treffen.titel])return;fut.push({d:d,z:D.treffen.zeit,t:D.treffen.titel,x:D.treffen.text})});
   function cmp(a,b){return a.d-b.d||(a.z>b.z?1:-1)}
-  fut.sort(cmp);past.sort(cmp);
+  fut.sort(cmp);past.sort(function(a,b){return cmp(b,a)});
   function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
   function li(e){return '<li><time datetime="'+iso(e.d)+'">'+fmt(e.d,e.z)+'</time><h3>'+esc(e.t)+'</h3><p>'+esc(e.x)+(e.link?' <a href="'+e.link+'">Mehr Informationen</a>':'')+'</p></li>'}
   var z=document.getElementById('tl-zukunft'),v=document.getElementById('tl-vergangen');
