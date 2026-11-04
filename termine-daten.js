@@ -67,6 +67,13 @@ window.BDT_TERMINE={
    "text": "Gemeindezentrum der ev. Kirchengemeinde Marwitz-Velten, Breite Str. 17, 16727 Velten. Öffentlich, alle sind willkommen."
   },
   {
+   "datum": "2026-11-04",
+   "zeit": "",
+   "titel": "Demokratiearbeit in Oberhavel: Analyse vorgestellt",
+   "text": "Vorstellung des Entwurfs der Situations- und Ressourcenanalyse der Partnerschaft für Demokratie Oberhavel in der Kulturfuge Oranienburg, mit Werkstatt-Gespräch. Das Bündnis war dabei und hat sich mit Akteuren aus dem Landkreis vernetzt.",
+   "link": "demokratiearbeit-oberhavel.html"
+  },
+  {
    "datum": "2026-11-08",
    "zeit": "11:00",
    "titel": "Velten hält zusammen: Vielfalt feiern",
