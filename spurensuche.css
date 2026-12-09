@@ -63,3 +63,9 @@ section figure{margin:var(--space-4) 0;max-width:900px}
 .faq summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .faq details[open] summary{margin-bottom:.4rem}
 .faq p{margin:.3rem 0 0}
+
+/* Icons am Zeitstrahl */
+.chips .ty{display:inline-flex;align-items:center;gap:6px}
+.ic{flex:none;display:block}
+.flt .ic{display:inline-block;vertical-align:-4px;margin-right:6px;width:18px;height:18px}
+.ev .chips .ic{width:24px;height:24px;padding:4px;border-radius:50%;background:color-mix(in srgb,var(--c) 14%,transparent);box-sizing:content-box}
