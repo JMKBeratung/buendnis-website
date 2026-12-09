@@ -1,0 +1,52 @@
+/* Spurensuche Velten: Ergänzungen zu stil.css */
+.subnav{margin:0 0 var(--space-4)}
+.subnav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.subnav a{display:inline-block;padding:var(--space-1) var(--space-3);border:2px solid var(--blue-text);border-radius:var(--radius-pill);color:var(--blue-text);font-weight:600;font-size:14px;text-decoration:none}
+.subnav a:hover{background:var(--blue);color:var(--white)}
+.subnav a[aria-current="page"]{background:var(--blue);color:var(--white)}
+a.pcard{text-decoration:none;color:var(--ink)}
+a.pcard:hover{border-color:var(--blue-text)}
+a.pcard h3{color:var(--blue-text)}
+a.pcard p{margin:0}
+
+.tools{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center;margin:0 0 var(--space-3)}
+.tools .label{color:var(--ink-muted);margin-right:var(--space-1);min-width:68px}
+.tools button.jump,.tools button.flt,.tools button.flt2{font:600 14px/20px var(--sans);background:transparent;color:var(--ink);border:2px solid var(--ink);border-radius:var(--radius-pill);padding:var(--space-1) var(--space-3);cursor:pointer}
+.tools button.jump:hover,.tools button.flt:hover,.tools button.flt2:hover{background:var(--ink);color:var(--white)}
+.tools button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.tools .btn.alt{padding:6px 18px;font-size:15px}
+
+.scroller{display:flex;gap:0;margin:var(--space-3) 0 var(--space-3);padding:56px 0 var(--space-3);list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:4px;cursor:grab;overscroll-behavior-x:contain}
+.scroller.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.scroller:focus-visible{outline:3px solid var(--blue-text);outline-offset:3px}
+.ev{flex:0 0 min(82vw,330px);min-width:0;scroll-snap-align:start;border-top:5px solid var(--ink);position:relative;padding-right:var(--space-3)}
+.ev[hidden]{display:none}
+.ev::before{content:"";position:absolute;top:-13px;left:0;width:21px;height:21px;border-radius:50%;background:var(--c);border:4px solid var(--bg);box-sizing:content-box;margin-left:-4px}
+.ev .when{position:absolute;top:-46px;left:0;font:700 20px/28px var(--sans);white-space:nowrap}
+.evc{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:var(--radius-md);padding:var(--space-3);height:calc(100% - 22px);display:flex;flex-direction:column;gap:var(--space-2)}
+.chips{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.chips .ty{font:600 13px/20px var(--sans);color:var(--c)}
+.chips .qa{font:600 12px/18px var(--sans);color:var(--ink-muted);border:1px solid var(--line);border-radius:var(--radius-pill);padding:0 8px}
+.ev .tx{margin:0;font-size:15px;line-height:24px}
+.ev .qu{margin:auto 0 0;font-size:13px;line-height:20px;color:var(--ink-muted)}
+.ev .go{align-self:flex-start;font-weight:600;font-size:14px}
+.t-g{--c:var(--red-text)}.t-s{--c:#8a5a00}.t-w{--c:var(--blue-text)}.t-p{--c:#1e7b4a}.t-j{--c:var(--ink-muted)}
+.scroller::after{content:"";flex:0 0 var(--space-3)}
+
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:var(--space-4);margin:var(--space-3) 0}
+.fund{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.fund[hidden]{display:none}
+.fund img{width:100%;height:auto;border-radius:0;border-bottom:1px solid var(--line)}
+.fund .fb{padding:var(--space-3) var(--space-4) var(--space-4);display:flex;flex-direction:column;gap:var(--space-2)}
+.fund .meta{margin:0;font-size:13px;line-height:20px;font-weight:600;color:var(--ink-muted)}
+.fund .frage{margin:0;font:600 19px/28px var(--sans)}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:var(--space-3);list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-left:6px solid var(--yellow);padding:2px 0 2px var(--space-3)}
+.steps li::before{content:"Schritt " counter(s);display:block;font-size:13px;font-weight:600;color:var(--ink-muted)}
+.steps strong{display:block;font-size:18px;line-height:26px}
+
+table.wide{max-width:none}
+section figure{margin:var(--space-4) 0;max-width:900px}
+.prose h3{margin:var(--space-4) 0 var(--space-2)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
