@@ -50,3 +50,16 @@ table.wide{max-width:none}
 section figure{margin:var(--space-4) 0;max-width:900px}
 .prose h3{margin:var(--space-4) 0 var(--space-2)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Brotkrumen, Kurzantwort, FAQ */
+.crumbs{margin:.6rem 0 0;font-size:.85rem}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0}
+.crumbs li+li::before{content:"/";margin-right:.25rem;color:var(--ink);opacity:.5}
+.crumbs a{color:var(--ink)}
+.crumbs a[aria-current]{font-weight:600;text-decoration:none}
+.note.kurz{margin-top:1rem}
+.faq details{border:1px solid rgba(28,33,71,.18);border-radius:10px;padding:.7rem 1rem;margin:.6rem 0;background:#fff}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.faq summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.faq details[open] summary{margin-bottom:.4rem}
+.faq p{margin:.3rem 0 0}
