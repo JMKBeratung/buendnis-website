@@ -91,7 +91,7 @@ window.BDT_TERMINE={
    "datum": "2027-01-22",
    "zeit": "16:45",
    "titel": "Infoabend: Eine Kachel fehlt",
-   "text": "Zwangsarbeit, Verfolgung und KZ-Haft in Velten 1933 bis 1945. Jens-Martin Krieg berichtet über die Rechercheergebnisse zu Zwangsarbeitenden und KZ-Häftlingen in Velten. 16:45 bis 19:00 Uhr, Gemeindezentrum Marwitz-Velten, Breite Str. 17, 16727 Velten. Alle sind willkommen.",
+   "text": "Zwangsarbeit, Verfolgung und KZ-Haft in Velten 1933 bis 1945. Jens-Martin Krieg berichtet über die Rechercheergebnisse zu Zwangsarbeitenden und KZ-Häftlingen in Velten. 16:45 bis 19:00 Uhr, Gemeindezentrum der ev. Kirchengemeinde Marwitz-Velten, Breite Str. 17, 16727 Velten. Alle sind willkommen.",
    "link": "velten-haelt-zusammen.html"
   },
   {
